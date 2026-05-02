@@ -2,11 +2,11 @@
 # https://docs.gradle.org/current/userguide/version_catalogs.html#sec::toml-dependencies-format
 
 [versions]
-commons-math3 = "3.6.1"
-guava = "33.5.0-jre"
 junit-jupiter = "6.0.1"
+webflux-version = "4.0.5"
+cron-utils = "9.2.1"
 
 [libraries]
-commons-math3 = { module = "org.apache.commons:commons-math3", version.ref = "commons-math3" }
-guava = { module = "com.google.guava:guava", version.ref = "guava" }
 junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit-jupiter" }
+spring-webflux = { module = "org.springframework.boot:spring-boot-starter-webflux", version.ref = "webflux-version" }
+cron-utils = { module = "com.cronutils:cron-utils", version.ref = "cron-utils" }
