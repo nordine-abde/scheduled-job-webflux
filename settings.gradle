@@ -12,3 +12,4 @@ plugins {
 
 rootProject.name = 'scheduled-job-webflux'
 include('lib')
+include('example')
